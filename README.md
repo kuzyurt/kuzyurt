@@ -12,10 +12,10 @@ My public repos cover industrial control, robotics, ML experiments, and open-sou
 
 | Repo | Stack | What it is |
 | :--- | :--- | :--- |
-| [smartcell](https://github.com/kuzyurt/smartcell) | Python | SO-101 conveyor pick-and-place research artifact. |
 | [vision-based-drone-landing-ml](https://github.com/kuzyurt/vision-based-drone-landing-ml) | Python | Camera-based drone landing on moving boats. |
+| [smartcell](https://github.com/kuzyurt/smartcell) | Python | SO-101 conveyor pick-and-place research artifact. |
+| [toolrator/Toolrator](https://github.com/toolrator/Toolrator) | TypeScript | Search engine and local direct client for the agent web. |
 | [FUP-Editor-Web](https://github.com/kuzyurt/FUP-Editor-Web) | TypeScript | Web-based IEC 61131-3 FBD editor and PLC simulator. |
 | [flappy-bird-ai](https://github.com/kuzyurt/flappy-bird-ai) | Python | DQN agent with Python training and browser demo. |
-| [toolrator/Toolrator](https://github.com/toolrator/Toolrator) | TypeScript | Search engine and local direct client for the agent web. |
 
 [toolrator.org](https://toolrator.org) | [aerodock](https://aerodock-b9t.pages.dev/)
