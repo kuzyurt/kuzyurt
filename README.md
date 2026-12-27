@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header_dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header_light.svg" />
-  <img src="./assets/header_light.svg" alt="Abdussamed Kuzyurt. Electronics, robotics, software, and AI." width="100%" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header_light.svg" />
+    <img src="./assets/header_light.svg" alt="Abdussamed Kuzyurt. Electronics, robotics, software, and AI." width="100%" />
+  </picture>
+</p>
 
 Working across electronics, robotics, software, and AI. Studying electrical engineering at HTL Wiener Neustadt.
 
